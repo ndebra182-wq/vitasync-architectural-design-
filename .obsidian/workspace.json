@@ -15,16 +15,48 @@
               "state": {
                 "file": "Client details.canvas",
                 "viewState": {
-                  "x": -3011.1089402691714,
-                  "y": -1899.1370355922766,
+                  "x": -4876.249620503731,
+                  "y": -4275.2369141545705,
                   "zoom": -1.5860618222587637
                 }
               },
               "icon": "lucide-layout-dashboard",
               "title": "Client details"
             }
+          },
+          {
+            "id": "f57d8848abcae216",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "54e60e449e74e209",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "hotel booking.canvas",
+                "viewState": {
+                  "x": 314.5866259765628,
+                  "y": -249.2774484653725,
+                  "zoom": -0.7806381948126688
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "hotel booking"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -186,14 +218,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "659f0fc29ad5e442",
+  "active": "54e60e449e74e209",
   "lastOpenFiles": [
-    "README.md",
     "Untitled.md",
     "Client Details.md",
+    "Hotel/Untitled.canvas",
     "Untitled.base",
-    "Minimum Care Loop.canvas",
     "Client details.canvas",
+    "Hotel/Untitled.md",
+    "Minimum Care Loop.canvas",
+    "hotel booking.canvas",
+    "Untitled 1.md",
+    "Hotel",
+    "Untitled",
+    "README.md",
     "Welcome.md"
   ]
 }

@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"f14c2df37f8106c5","x":180,"y":-680,"width":640,"height":770,"type":"group","label":"Admin "},
+		{"id":"feaf6cafeac45142","x":-440,"y":-520,"width":500,"height":590,"type":"group","label":"Client"},
+		{"id":"cddd4ec78c64bc9d","x":543,"y":-55,"width":197,"height":125,"color":"4","type":"text","text":"Rooms \n-id \n-type\n-price\n"},
+		{"id":"2c472ac030403f46","x":220,"y":-464,"width":250,"height":130,"color":"2","type":"text","text":"Sales summary \n-number of sales\n-total sales amount\n-sale payment types "},
+		{"id":"f9a29b7004515fc8","x":213,"y":-238,"width":265,"height":188,"color":"4","type":"text","text":"Schedule\n-room id \n-booking room id \n-booking dates \n-check in and check out dates \n-status "},
+		{"id":"cb91b84c15fa5899","x":-410,"y":-498,"width":180,"height":260,"color":"3","type":"text","text":"Personal details \n-id\n-name\n-phone number \n-email\n-gender\n-age\n-nationality \n-address\n"},
+		{"id":"756344ecbe2a5f9a","x":-180,"y":-494,"width":210,"height":190,"color":"2","type":"text","text":"Payment information \n-amount \n-payment method \n-currency\n-card details\\phone number \n"},
+		{"id":"5b1753c8a2229984","x":-420,"y":-190,"width":200,"height":140,"color":"4","type":"text","text":"Room preferences \n-room type \n-number of guests \n-special requests "},
+		{"id":"9e21f8f70a7f11ad","x":580,"y":-626,"width":193,"height":128,"color":"3","type":"text","text":"Clients database \n-id \n-name \n-history "}
+	],
+	"edges":[
+		{"id":"50a1d5f7c6b1f587","fromNode":"5b1753c8a2229984","fromSide":"right","toNode":"756344ecbe2a5f9a","toSide":"bottom","color":"#cbc3c3","label":"determines "},
+		{"id":"a25bbc3826f3c7b8","fromNode":"756344ecbe2a5f9a","fromSide":"right","toNode":"2c472ac030403f46","toSide":"left","color":"#cfc4c4","label":"updates "},
+		{"id":"b34a07b087af6276","fromNode":"5b1753c8a2229984","fromSide":"right","toNode":"f9a29b7004515fc8","toSide":"bottom","color":"#e7dede","label":"determines"},
+		{"id":"7645cd29ddae220c","fromNode":"f9a29b7004515fc8","fromSide":"right","toNode":"cddd4ec78c64bc9d","toSide":"top","color":"#e5d7d7","label":"picks"},
+		{"id":"c211c71008dade61","fromNode":"cb91b84c15fa5899","fromSide":"top","toNode":"9e21f8f70a7f11ad","toSide":"left","color":"#e8d9d9","label":"are stored in "}
+	]
+}
